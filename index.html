@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  Halaman perantara untuk preview link (WhatsApp, Facebook, Telegram, X).
+  Crawler membaca meta tag di bawah. Tamu langsung dialihkan ke undangan utama,
+  dan ?to=Nama+Tamu ikut terbawa.
+  Untuk mengubah teks preview: edit title & description di bawah (semua tempat).
+-->
+<title>The Wedding of Salsa &amp; Asep</title>
+<meta name="description" content="Dengan penuh syukur, kami mengundang Anda di pernikahan Salsa &amp; Asep.">
+<meta name="robots" content="noindex">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="The Wedding of Salsa &amp; Asep">
+<meta property="og:title" content="The Wedding of Salsa &amp; Asep">
+<meta property="og:description" content="Dengan penuh syukur, kami mengundang Anda di pernikahan Salsa &amp; Asep.">
+<!-- og:url harus alamat halaman ini sendiri, bukan asep-salsa.site (yang diblokir untuk crawler). -->
+<meta property="og:url" content="https://undangan.asep-salsa.site/">
+<meta property="og:image" content="https://undangan.asep-salsa.site/meta-image.jpg?v=1">
+<meta property="og:image:secure_url" content="https://undangan.asep-salsa.site/meta-image.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="567">
+<meta property="og:image:alt" content="Foto Salsa &amp; Asep">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Wedding of Salsa &amp; Asep">
+<meta name="twitter:description" content="Dengan penuh syukur, kami mengundang Anda di pernikahan Salsa &amp; Asep.">
+<meta name="twitter:image" content="https://undangan.asep-salsa.site/meta-image.jpg?v=1">
+
+<meta name="theme-color" content="#3a0a0d">
+<script>
+  // Alamat undangan utama. Query (?to=...) dan hash ikut dibawa.
+  // Domain tujuan tetap, jadi isi query tidak bisa mengalihkan ke situs lain.
+  (function () {
+    var TARGET = 'https://asep-salsa.site/';
+    var q = location.search.charAt(0) === '?' ? location.search : '';
+    var h = location.hash.charAt(0) === '#' ? location.hash : '';
+    location.replace(TARGET + q + h);
+  })();
+</script>
+<style>
+  html,body{height:100%;margin:0}
+  body{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;
+    background:#2e0709;color:#e3c394;font-family:Georgia,'Times New Roman',serif;text-align:center}
+  h1{font-weight:400;font-size:34px;letter-spacing:.04em;margin:0}
+  p{margin:0;color:#fdf3ea;font-size:15px}
+  a{color:#e3c394}
+</style>
+</head>
+<body>
+  <h1>Salsa &amp; Asep</h1>
+  <p>Membuka undangan&hellip;</p>
+  <noscript><p><a href="https://asep-salsa.site/">Klik di sini untuk membuka undangan</a></p></noscript>
+</body>
+</html>
